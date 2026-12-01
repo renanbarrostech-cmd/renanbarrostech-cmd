@@ -617,13 +617,13 @@ pie showData
 ```mermaid
 xychart-beta
     title "Repositórios criados por mês"
-    x-axis ["mai/26", "jun/26", "jul/26", "ago/26", "set/26", "out/26", "nov/26"]
+    x-axis ["mai/26", "jun/26", "jul/26", "ago/26", "set/26", "out/26", "nov/26", "dez/26"]
     y-axis "Repositórios" 0 --> 10
-    bar [2, 0, 1, 3, 8, 1, 0]
-    line [2, 0, 1, 3, 8, 1, 0]
+    bar [2, 0, 1, 3, 8, 1, 0, 0]
+    line [2, 0, 1, 3, 8, 1, 0, 0]
 ```
 
-**🧊 Os mesmos números em 3D** (gire com o mouse, dê zoom com a roda). Da esquerda para a direita: mai/26, jun/26, jul/26, ago/26, set/26, out/26, nov/26.
+**🧊 Os mesmos números em 3D** (gire com o mouse, dê zoom com a roda). Da esquerda para a direita: mai/26, jun/26, jul/26, ago/26, set/26, out/26, nov/26, dez/26.
 
 ```stl
 solid repositorios_por_mes
@@ -631,41 +631,41 @@ solid repositorios_por_mes
     outer loop
       vertex -4.000 -4.000 -1.000
       vertex -4.000 12.000 -1.000
-      vertex 84.000 12.000 -1.000
+      vertex 96.000 12.000 -1.000
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex -4.000 -4.000 -1.000
-      vertex 84.000 12.000 -1.000
-      vertex 84.000 -4.000 -1.000
+      vertex 96.000 12.000 -1.000
+      vertex 96.000 -4.000 -1.000
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex -4.000 -4.000 0.000
-      vertex 84.000 -4.000 0.000
-      vertex 84.000 12.000 0.000
+      vertex 96.000 -4.000 0.000
+      vertex 96.000 12.000 0.000
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex -4.000 -4.000 0.000
-      vertex 84.000 12.000 0.000
+      vertex 96.000 12.000 0.000
       vertex -4.000 12.000 0.000
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
       vertex -4.000 -4.000 -1.000
-      vertex 84.000 -4.000 -1.000
-      vertex 84.000 -4.000 0.000
+      vertex 96.000 -4.000 -1.000
+      vertex 96.000 -4.000 0.000
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
       vertex -4.000 -4.000 -1.000
-      vertex 84.000 -4.000 0.000
+      vertex 96.000 -4.000 0.000
       vertex -4.000 -4.000 0.000
     endloop
   endfacet
@@ -673,14 +673,14 @@ solid repositorios_por_mes
     outer loop
       vertex -4.000 12.000 -1.000
       vertex -4.000 12.000 0.000
-      vertex 84.000 12.000 0.000
+      vertex 96.000 12.000 0.000
     endloop
   endfacet
   facet normal 0 1 0
     outer loop
       vertex -4.000 12.000 -1.000
-      vertex 84.000 12.000 0.000
-      vertex 84.000 12.000 -1.000
+      vertex 96.000 12.000 0.000
+      vertex 96.000 12.000 -1.000
     endloop
   endfacet
   facet normal -1 0 0
@@ -699,16 +699,16 @@ solid repositorios_por_mes
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 84.000 -4.000 -1.000
-      vertex 84.000 12.000 -1.000
-      vertex 84.000 12.000 0.000
+      vertex 96.000 -4.000 -1.000
+      vertex 96.000 12.000 -1.000
+      vertex 96.000 12.000 0.000
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 84.000 -4.000 -1.000
-      vertex 84.000 12.000 0.000
-      vertex 84.000 -4.000 0.000
+      vertex 96.000 -4.000 -1.000
+      vertex 96.000 12.000 0.000
+      vertex 96.000 -4.000 0.000
     endloop
   endfacet
   facet normal 0 0 -1
@@ -1297,6 +1297,90 @@ solid repositorios_por_mes
       vertex 80.000 0.000 0.000
       vertex 80.000 8.000 0.600
       vertex 80.000 0.000 0.600
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 84.000 0.000 0.000
+      vertex 84.000 8.000 0.000
+      vertex 92.000 8.000 0.000
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 84.000 0.000 0.000
+      vertex 92.000 8.000 0.000
+      vertex 92.000 0.000 0.000
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 84.000 0.000 0.600
+      vertex 92.000 0.000 0.600
+      vertex 92.000 8.000 0.600
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 84.000 0.000 0.600
+      vertex 92.000 8.000 0.600
+      vertex 84.000 8.000 0.600
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 84.000 0.000 0.000
+      vertex 92.000 0.000 0.000
+      vertex 92.000 0.000 0.600
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 84.000 0.000 0.000
+      vertex 92.000 0.000 0.600
+      vertex 84.000 0.000 0.600
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 84.000 8.000 0.000
+      vertex 84.000 8.000 0.600
+      vertex 92.000 8.000 0.600
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 84.000 8.000 0.000
+      vertex 92.000 8.000 0.600
+      vertex 92.000 8.000 0.000
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 84.000 0.000 0.000
+      vertex 84.000 0.000 0.600
+      vertex 84.000 8.000 0.600
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 84.000 0.000 0.000
+      vertex 84.000 8.000 0.600
+      vertex 84.000 8.000 0.000
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 92.000 0.000 0.000
+      vertex 92.000 8.000 0.000
+      vertex 92.000 8.000 0.600
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 92.000 0.000 0.000
+      vertex 92.000 8.000 0.600
+      vertex 92.000 0.000 0.600
     endloop
   endfacet
 endsolid repositorios_por_mes
@@ -1320,7 +1404,7 @@ endsolid repositorios_por_mes
 | [portfolio-devbarrostech](https://github.com/renanbarrostech-cmd/portfolio-devbarrostech) | Primeira versão do portfólio em Next.js (maio/2026). | TypeScript | 2026-05-14 |
 | [mini-game](https://github.com/renanbarrostech-cmd/mini-game) | — | TypeScript | 2026-05-14 |
 
-<sub>🤖 Lido da API do GitHub em 01/11 às 19:11.</sub>
+<sub>🤖 Lido da API do GitHub em 30/11 às 23:39.</sub>
 
 </details>
 <!-- AUTO:repos:END -->
